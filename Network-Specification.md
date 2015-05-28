@@ -206,84 +206,259 @@ Firm `B` has 40 unemployed affiliates; they are unemployed by virtue of `worker_
 Another, longer, example:
 
 ```json
-{
-  "isHiringProb": 0.5,
-  
+{ 
+  "isHiringProb": 0.8, 
+
   "firms": {
-    "F0": {
-      "workers": [
-        {"num": 23, "employed": true},
-        {"num": 35, "employed": false}
-      ]
+    "firm31-sector2-age1": {
+      "neighbors": ["firm27-sector2-age2", "firm53-sector3-age2", "firm25-sector2-age1", "firm28-sector2-age3", "firm35-sector2-age1"],
+      "color": "orangered"
     },
-    "F1": {
-      "workers": [
-        {"num": 81, "employed": true},
-        {"num": 91, "employed": false}
-      ],
-      "neighbors": ["F0"]
+    "firm29-sector2-age2": {
+      "neighbors": ["firm8-sector1-age3", "firm32-sector2-age2"],
+      "color": "orangered"
     },
-    "F2": {
-      "workers": [
-        {"num": 51, "employed": true},
-        {"num": 82, "employed": false}
-      ]
+    "firm10-sector1-age1": {
+      "neighbors": ["firm16-sector1-age3", "firm12-sector1-age2", "firm6-sector1-age2", "firm8-sector1-age3", "firm19-sector1-age3", "firm18-sector1-age2", "firm4-sector1-age3", "firm44-sector3-age2", "firm5-sector1-age3"],
+      "color": "dodgerblue"
     },
-    "F3": {
-      "workers": [
-        {"num": 11, "employed": true},
-        {"num": 54, "employed": false}
-      ]
+    "firm50-sector3-age3": {
+      "neighbors": ["firm42-sector3-age2", "firm48-sector3-age2", "firm49-sector3-age2", "firm52-sector3-age2", "firm24-sector2-age2", "firm41-sector3-age2", "firm44-sector3-age2", "firm58-sector3-age2"],
+      "color": "forestgreen"
     },
-    "F4": {
-      "workers": [
-        {"num": 72, "employed": true},
-        {"num": 89, "employed": false}
-      ],
-      "neighbors": ["F1"]
+    "firm21-sector2-age3": {
+      "neighbors": ["firm38-sector2-age3", "firm40-sector2-age3"],
+      "color": "orangered"
     },
-    "F5": {
-      "workers": [
-        {"num": 51, "employed": true},
-        {"num": 13, "employed": false}
-      ]
+    "firm8-sector1-age3": {
+      "neighbors": ["firm14-sector1-age3", "firm11-sector1-age3", "firm10-sector1-age1", "firm45-sector3-age3", "firm6-sector1-age2", "firm1-sector1-age3", "firm15-sector1-age1", "firm29-sector2-age2", "firm9-sector1-age2", "firm7-sector1-age1", "firm12-sector1-age2", "firm3-sector1-age1"],
+      "color": "dodgerblue"
     },
-    "F6": {
-      "workers": [
-        {"num": 32, "employed": true},
-        {"num": 41, "employed": false}
-      ],
-      "neighbors": ["F5"]
+    "firm25-sector2-age1": {
+      "neighbors": ["firm31-sector2-age1", "firm36-sector2-age2", "firm19-sector1-age3"],
+      "color": "orangered"
     },
-    "F7": {
-      "workers": [
-        {"num": 42, "employed": true},
-        {"num": 63, "employed": false}
-      ],
-      "neighbors": ["F0", "F1"]
+    "firm12-sector1-age2": {
+      "neighbors": ["firm10-sector1-age1", "firm6-sector1-age2", "firm8-sector1-age3", "firm39-sector2-age1", "firm13-sector1-age2", "firm1-sector1-age3"],
+      "color": "dodgerblue"
     },
-    "F8": {
-      "workers": [
-        {"num": 49, "employed": true},
-        {"num": 38, "employed": false}
-      ],
-      "neighbors": ["F0", "F2", "F4", "F5", "F6"]
+    "firm7-sector1-age1": {
+      "neighbors": ["firm16-sector1-age3", "firm6-sector1-age2", "firm8-sector1-age3", "firm19-sector1-age3", "firm4-sector1-age3", "firm5-sector1-age3", "firm1-sector1-age3"],
+      "color": "dodgerblue"
     },
-    "F9": {
-      "workers": [
-        {"num": 46, "employed": true},
-        {"num": 22, "employed": false}
-      ],
-      "neighbors": ["F0", "F2", "F3", "F7", "F8"]
+    "firm46-sector3-age3": {
+      "neighbors": ["firm45-sector3-age3", "firm42-sector3-age2", "firm58-sector3-age2", "firm52-sector3-age2", "firm54-sector3-age2", "firm57-sector3-age2", "firm55-sector3-age1"],
+      "color": "forestgreen"
+    },
+    "firm60-sector3-age2": {
+      "neighbors": ["firm43-sector3-age2", "firm23-sector2-age2", "firm42-sector3-age2", "firm48-sector3-age2", "firm54-sector3-age2", "firm44-sector3-age2", "firm58-sector3-age2", "firm13-sector1-age2", "firm57-sector3-age2"],
+      "color": "forestgreen"
+    },
+    "firm23-sector2-age2": {
+      "neighbors": ["firm16-sector1-age3", "firm60-sector3-age2"],
+      "color": "orangered"
+    },
+    "firm16-sector1-age3": {
+      "neighbors": ["firm10-sector1-age1", "firm59-sector3-age1", "firm18-sector1-age2", "firm7-sector1-age1", "firm5-sector1-age3", "firm3-sector1-age1", "firm23-sector2-age2"],
+      "color": "dodgerblue"
+    },
+    "firm14-sector1-age3": {
+      "neighbors": ["firm8-sector1-age3", "firm3-sector1-age1", "firm9-sector1-age2", "firm36-sector2-age2", "firm4-sector1-age3"],
+      "color": "dodgerblue"
+    },
+    "firm11-sector1-age3": {
+      "neighbors": ["firm8-sector1-age3", "firm4-sector1-age3", "firm17-sector1-age1", "firm9-sector1-age2", "firm55-sector3-age1", "firm1-sector1-age3"],
+      "color": "dodgerblue"
+    },
+    "firm56-sector3-age1": {
+      "neighbors": ["firm43-sector3-age2", "firm51-sector3-age1", "firm45-sector3-age3", "firm48-sector3-age2", "firm42-sector3-age2", "firm53-sector3-age2", "firm17-sector1-age1", "firm47-sector3-age1"],
+      "color": "forestgreen"
+    },
+    "firm53-sector3-age2": {
+      "neighbors": ["firm43-sector3-age2", "firm31-sector2-age1", "firm56-sector3-age1", "firm42-sector3-age2", "firm49-sector3-age2", "firm54-sector3-age2", "firm57-sector3-age2", "firm59-sector3-age1"],
+      "color": "forestgreen"
+    },
+    "firm19-sector1-age3": {
+      "neighbors": ["firm5-sector1-age3", "firm7-sector1-age1", "firm1-sector1-age3", "firm10-sector1-age1", "firm25-sector2-age1"],
+      "color": "dodgerblue"
+    },
+    "firm52-sector3-age2": {
+      "neighbors": ["firm50-sector3-age3", "firm45-sector3-age3", "firm42-sector3-age2", "firm41-sector3-age2", "firm57-sector3-age2", "firm46-sector3-age3", "firm59-sector3-age1"],
+      "color": "forestgreen"
+    },
+    "firm37-sector2-age1": {
+      "neighbors": ["firm58-sector3-age2", "firm15-sector1-age1"],
+      "color": "orangered"
+    },
+    "firm38-sector2-age3": {
+      "neighbors": ["firm21-sector2-age3", "firm36-sector2-age2"],
+      "color": "orangered"
+    },
+    "firm33-sector2-age3": {
+      "neighbors": ["firm20-sector1-age1", "firm42-sector3-age2"],
+      "color": "orangered"
+    },
+    "firm15-sector1-age1": {
+      "neighbors": ["firm6-sector1-age2", "firm8-sector1-age3", "firm37-sector2-age1", "firm17-sector1-age1", "firm4-sector1-age3", "firm1-sector1-age3"],
+      "color": "dodgerblue"
+    },
+    "firm44-sector3-age2": {
+      "neighbors": ["firm50-sector3-age3", "firm51-sector3-age1", "firm10-sector1-age1", "firm45-sector3-age3", "firm40-sector2-age3", "firm58-sector3-age2", "firm47-sector3-age1", "firm55-sector3-age1", "firm60-sector3-age2"],
+      "color": "forestgreen"
+    },
+    "firm47-sector3-age1": {
+      "neighbors": ["firm43-sector3-age2", "firm56-sector3-age1", "firm48-sector3-age2", "firm44-sector3-age2", "firm55-sector3-age1", "firm22-sector2-age3", "firm59-sector3-age1", "firm57-sector3-age2"],
+      "color": "forestgreen"
+    },
+    "firm30-sector2-age3": {
+      "neighbors": ["firm36-sector2-age2", "firm1-sector1-age3", "firm22-sector2-age3"],
+      "color": "orangered"
+    },
+    "firm39-sector2-age1": {
+      "neighbors": ["firm27-sector2-age2", "firm12-sector1-age2", "firm28-sector2-age3", "firm40-sector2-age3"],
+      "color": "orangered"
+    },
+    "firm20-sector1-age1": {
+      "neighbors": ["firm6-sector1-age2", "firm49-sector3-age2", "firm18-sector1-age2", "firm33-sector2-age3", "firm17-sector1-age1", "firm3-sector1-age1"],
+      "color": "dodgerblue"
+    },
+    "firm22-sector2-age3": {
+      "neighbors": ["firm30-sector2-age3", "firm24-sector2-age2", "firm47-sector3-age1"],
+      "color": "orangered"
+    },
+    "firm1-sector1-age3": {
+      "neighbors": ["firm11-sector1-age3", "firm30-sector2-age3", "firm8-sector1-age3", "firm19-sector1-age3", "firm7-sector1-age1", "firm15-sector1-age1", "firm57-sector3-age2", "firm5-sector1-age3", "firm12-sector1-age2"],
+      "color": "dodgerblue"
+    },
+    "firm9-sector1-age2": {
+      "neighbors": ["firm14-sector1-age3", "firm11-sector1-age3", "firm6-sector1-age2", "firm8-sector1-age3", "firm4-sector1-age3", "firm17-sector1-age1", "firm3-sector1-age1"],
+      "color": "dodgerblue"
+    },
+    "firm43-sector3-age2": {
+      "neighbors": ["firm56-sector3-age1", "firm48-sector3-age2", "firm49-sector3-age2", "firm53-sector3-age2", "firm47-sector3-age1", "firm55-sector3-age1", "firm60-sector3-age2"],
+      "color": "forestgreen"
+    },
+    "firm26-sector2-age3": {
+      "neighbors": ["firm48-sector3-age2", "firm34-sector2-age2", "firm35-sector2-age1", "firm40-sector2-age3"],
+      "color": "orangered"
+    },
+    "firm34-sector2-age2": {
+      "neighbors": ["firm26-sector2-age3", "firm18-sector1-age2"],
+      "color": "orangered"
+    },
+    "firm6-sector1-age2": {
+      "neighbors": ["firm12-sector1-age2", "firm10-sector1-age1", "firm8-sector1-age3", "firm4-sector1-age3", "firm7-sector1-age1", "firm15-sector1-age1", "firm9-sector1-age2", "firm5-sector1-age3", "firm20-sector1-age1", "firm13-sector1-age2", "firm3-sector1-age1", "firm2-sector1-age1"],
+      "color": "dodgerblue"
+    },
+    "firm48-sector3-age2": {
+      "neighbors": ["firm43-sector3-age2", "firm50-sector3-age3", "firm26-sector2-age3", "firm56-sector3-age1", "firm41-sector3-age2", "firm47-sector3-age1", "firm58-sector3-age2", "firm60-sector3-age2"],
+      "color": "forestgreen"
+    },
+    "firm49-sector3-age2": {
+      "neighbors": ["firm43-sector3-age2", "firm50-sector3-age3", "firm51-sector3-age1", "firm45-sector3-age3", "firm53-sector3-age2", "firm41-sector3-age2", "firm55-sector3-age1", "firm20-sector1-age1"],
+      "color": "forestgreen"
+    },
+    "firm36-sector2-age2": {
+      "neighbors": ["firm24-sector2-age2", "firm30-sector2-age3", "firm14-sector1-age3", "firm25-sector2-age1", "firm38-sector2-age3"],
+      "color": "orangered"
+    },
+    "firm4-sector1-age3": {
+      "neighbors": ["firm14-sector1-age3", "firm11-sector1-age3", "firm10-sector1-age1", "firm6-sector1-age2", "firm41-sector3-age2", "firm7-sector1-age1", "firm15-sector1-age1", "firm9-sector1-age2", "firm5-sector1-age3", "firm13-sector1-age2"],
+      "color": "dodgerblue"
+    },
+    "firm58-sector3-age2": {
+      "neighbors": ["firm50-sector3-age3", "firm51-sector3-age1", "firm48-sector3-age2", "firm18-sector1-age2", "firm37-sector2-age1", "firm41-sector3-age2", "firm44-sector3-age2", "firm46-sector3-age3", "firm60-sector3-age2"],
+      "color": "forestgreen"
+    },
+    "firm17-sector1-age1": {
+      "neighbors": ["firm11-sector1-age3", "firm56-sector3-age1", "firm15-sector1-age1", "firm9-sector1-age2", "firm20-sector1-age1", "firm3-sector1-age1"],
+      "color": "dodgerblue"
+    },
+    "firm55-sector3-age1": {
+      "neighbors": ["firm43-sector3-age2", "firm11-sector1-age3", "firm49-sector3-age2", "firm54-sector3-age2", "firm44-sector3-age2", "firm47-sector3-age1", "firm46-sector3-age3", "firm59-sector3-age1"],
+      "color": "forestgreen"
+    },
+    "firm51-sector3-age1": {
+      "neighbors": ["firm56-sector3-age1", "firm49-sector3-age2", "firm41-sector3-age2", "firm54-sector3-age2", "firm44-sector3-age2", "firm58-sector3-age2", "firm57-sector3-age2"],
+      "color": "forestgreen"
+    },
+    "firm32-sector2-age2": {
+      "neighbors": ["firm24-sector2-age2", "firm29-sector2-age2", "firm45-sector3-age3"],
+      "color": "orangered"
+    },
+    "firm59-sector3-age1": {
+      "neighbors": ["firm16-sector1-age3", "firm52-sector3-age2", "firm53-sector3-age2", "firm41-sector3-age2", "firm54-sector3-age2", "firm57-sector3-age2", "firm47-sector3-age1", "firm55-sector3-age1"],
+      "color": "forestgreen"
+    },
+    "firm35-sector2-age1": {
+      "neighbors": ["firm31-sector2-age1", "firm26-sector2-age3"],
+      "color": "orangered"
+    },
+    "firm40-sector2-age3": {
+      "neighbors": ["firm24-sector2-age2", "firm39-sector2-age1", "firm21-sector2-age3", "firm26-sector2-age3", "firm44-sector3-age2"],
+      "color": "orangered"
+    },
+    "firm13-sector1-age2": {
+      "neighbors": ["firm12-sector1-age2", "firm6-sector1-age2", "firm18-sector1-age2", "firm4-sector1-age3", "firm24-sector2-age2", "firm60-sector3-age2", "firm3-sector1-age1"],
+      "color": "dodgerblue"
+    },
+    "firm28-sector2-age3": {
+      "neighbors": ["firm31-sector2-age1", "firm54-sector3-age2", "firm39-sector2-age1"],
+      "color": "orangered"
+    },
+    "firm42-sector3-age2": {
+      "neighbors": ["firm50-sector3-age3", "firm56-sector3-age1", "firm45-sector3-age3", "firm33-sector2-age3", "firm53-sector3-age2", "firm52-sector3-age2", "firm46-sector3-age3", "firm60-sector3-age2"],
+      "color": "forestgreen"
+    },
+    "firm45-sector3-age3": {
+      "neighbors": ["firm56-sector3-age1", "firm42-sector3-age2", "firm49-sector3-age2", "firm8-sector1-age3", "firm32-sector2-age2", "firm52-sector3-age2", "firm54-sector3-age2", "firm44-sector3-age2", "firm46-sector3-age3"],
+      "color": "forestgreen"
+    },
+    "firm18-sector1-age2": {
+      "neighbors": ["firm16-sector1-age3", "firm10-sector1-age1", "firm58-sector3-age2", "firm5-sector1-age3", "firm20-sector1-age1", "firm13-sector1-age2", "firm34-sector2-age2"],
+      "color": "dodgerblue"
+    },
+    "firm24-sector2-age2": {
+      "neighbors": ["firm50-sector3-age3", "firm13-sector1-age2", "firm36-sector2-age2", "firm32-sector2-age2", "firm40-sector2-age3", "firm22-sector2-age3"],
+      "color": "orangered"
+    },
+    "firm41-sector3-age2": {
+      "neighbors": ["firm50-sector3-age3", "firm51-sector3-age1", "firm48-sector3-age2", "firm49-sector3-age2", "firm4-sector1-age3", "firm52-sector3-age2", "firm58-sector3-age2", "firm59-sector3-age1"],
+      "color": "forestgreen"
+    },
+    "firm54-sector3-age2": {
+      "neighbors": ["firm51-sector3-age1", "firm28-sector2-age3", "firm45-sector3-age3", "firm53-sector3-age2", "firm55-sector3-age1", "firm46-sector3-age3", "firm60-sector3-age2", "firm59-sector3-age1"],
+      "color": "forestgreen"
+    },
+    "firm57-sector3-age2": {
+      "neighbors": ["firm51-sector3-age1", "firm1-sector1-age3", "firm53-sector3-age2", "firm52-sector3-age2", "firm47-sector3-age1", "firm46-sector3-age3", "firm60-sector3-age2", "firm59-sector3-age1"],
+      "color": "forestgreen"
+    },
+    "firm5-sector1-age3": {
+      "neighbors": ["firm16-sector1-age3", "firm10-sector1-age1", "firm6-sector1-age2", "firm1-sector1-age3", "firm19-sector1-age3", "firm18-sector1-age2", "firm4-sector1-age3", "firm7-sector1-age1", "firm3-sector1-age1", "firm2-sector1-age1"],
+      "color": "dodgerblue"
+    },
+    "firm27-sector2-age2": {
+      "neighbors": ["firm31-sector2-age1", "firm39-sector2-age1"],
+      "color": "orangered"
+    },
+    "firm2-sector1-age1": {
+      "neighbors": ["firm5-sector1-age3", "firm6-sector1-age2"],
+      "color": "dodgerblue"
+    },
+    "firm3-sector1-age1": {
+      "neighbors": ["firm16-sector1-age3", "firm14-sector1-age3", "firm6-sector1-age2", "firm8-sector1-age3", "firm17-sector1-age1", "firm9-sector1-age2", "firm5-sector1-age3", "firm20-sector1-age1", "firm13-sector1-age2"],
+      "color": "dodgerblue"
     }
   },
 
   "firm_default": {
-    "hireProb": 0.8,
-    "fireProb": 0.1,
-    "isHiring": true
+    "hireProb": 0.9,
+    "fireProb": 0.05,
+    "isHiring": true,
+    "workers": [{"num": 10, "employed": true}]
   },
-  
+
   "worker_default": {
     "searchingProb": 1,
     "employed": true
