@@ -292,7 +292,7 @@ Another, longer, example:
 ```
 
 Giving rise to the following network
- 
-![example](img/example1.png)
+
+![example1](https://cloud.githubusercontent.com/assets/1383351/7863453/662eef86-0554-11e5-8368-9183051b115e.png)
 
 [JSON]: json.org
